@@ -2,9 +2,9 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.3.6",
+  "version": "0.4.0",
   "released": "2026-12-09",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.3.6",
-  "digest": "sha256:b71bee966a5197065a68f58d7c4e9de4d313a9e6398efc01647de96ca748cc3e",
-  "notes": "- **Update menu (web).** Server Settings → General → Updates checks for updates when opened and lists each available version with its release notes. Pick one, then **Update**.\n"
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.0",
+  "digest": "sha256:104ef375042e48fad09336e7a12ab89f09eaca14346c1303c3af80b60dbb15c8",
+  "notes": "- **Roles, Discord style.** Roles are an ordered list with names and colours. Everyone has **@everyone**; an account can have several roles, and their permissions add up. You can only manage roles and people below your own highest role.\n- **Permissions for everything.** Each server tool is now a permission you can give to a role: libraries, metadata, deleting media, Home, collections, prerolls, requests, users, roles, activity, settings, integrations, backups and updates. **Administrator** grants all of them.\n- **Per-library access.** A role can be allowed or denied a library, approving requests for it, and deleting media in it.\n- **Server owner.** The owner can hand the server over to another account.\n- **Role pills.** Roles marked to show appear on profile pages as coloured pills.\n- **From outside your network,** each permission follows the server's remote switches, so moderators can approve requests from anywhere.\n- **Profile limits.** An account's owner profile can switch permissions off for its other profiles.\n- Existing roles move over as they were: nobody gains or loses anything.\n- Apps older than 0.4.0 can't edit users and roles on this server; update them first.\n"
 }
