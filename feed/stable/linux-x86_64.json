@@ -2,9 +2,10 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.4/telescope-linux-0.3.4-x86_64.tar.gz",
-  "size": 20300775,
-  "sha256": "08cdb5a725766188726f65c35447e49b849d5512bbcd2bdb6e8a058677366675"
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.5/telescope-linux-0.3.5-x86_64.tar.gz",
+  "size": 20334127,
+  "sha256": "63f97ab8ccc2989b1e22dddad97cdf94a60c293584948e1329463962de31776d",
+  "notes": "- **Release notes.** The update card shows what's new in the version on offer, and after an update, **What's new** shows once.\n- **Server updates.** Server Settings → General has an Updates section with **Check for updates**, and shows a server update's release notes before you install it.\n"
 }
