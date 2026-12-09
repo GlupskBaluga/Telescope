@@ -1,0 +1,69 @@
+# Telescope server, the official way to run it (see README.md).
+#
+#   docker compose up -d
+#
+# Updating by hand:
+#
+#   docker compose pull
+#   docker compose up -d
+#
+# Settings go in a .env file beside this one (see README.md).
+
+name: telescope
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: telescope
+      POSTGRES_USER: telescope
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U telescope -d telescope"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - postgres:/var/lib/postgresql/data
+
+  server:
+    image: ${TELESCOPE_IMAGE:-ghcr.io/glupskbaluga/telescope-server}:${TELESCOPE_CHANNEL:-stable}
+    container_name: telescope-server
+    restart: unless-stopped
+    environment:
+      TELESCOPE_DATABASE_URL: postgres://telescope:${POSTGRES_PASSWORD}@db:5432/telescope
+      TELESCOPE_SERVER_ADDR: 0.0.0.0:3001
+      TELESCOPE_UPDATE_FEED: ${TELESCOPE_UPDATE_FEED:-}
+    volumes:
+      - data:/data
+      # Libraries, read only, for example:
+      # - /srv/media:/media:ro
+    ports:
+      - "${TELESCOPE_PORT:-3001}:3001"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # One-press updates from Server Settings. Optional: without it the server
+  # only tells administrators that an update is out. It is the only
+  # container with the Docker socket.
+  updater:
+    image: ${TELESCOPE_IMAGE:-ghcr.io/glupskbaluga/telescope-server}:${TELESCOPE_CHANNEL:-stable}
+    container_name: telescope-updater
+    command: telescope-updater
+    restart: unless-stopped
+    environment:
+      TELESCOPE_IMAGE_REPO: ${TELESCOPE_IMAGE:-ghcr.io/glupskbaluga/telescope-server}
+      TELESCOPE_SERVER_CONTAINER: telescope-server
+      TELESCOPE_SERVER_URL: http://telescope-server:3001
+      TELESCOPE_UPDATE_FEED: ${TELESCOPE_UPDATE_FEED:-}
+    volumes:
+      - data:/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      - server
+
+volumes:
+  postgres:
+  data:
