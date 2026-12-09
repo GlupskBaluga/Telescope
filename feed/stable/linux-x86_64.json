@@ -2,10 +2,10 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.3.6",
+  "version": "0.4.0",
   "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.6/telescope-linux-0.3.6-x86_64.tar.gz",
-  "size": 20302064,
-  "sha256": "d2959ee1af36716ad0928d81c6452347dece8b821f2cf6482844973050bc997a",
-  "notes": "- **Automatic updates.** Telescope downloads new versions in the background and switches to them the next time it starts, then shows what's new. Turn it off in Account → Preferences.\n- **Update menu.** Opening it checks for updates right away. Pick a version to see its release notes before you update.\n- **Server updates.** Server Settings → General → Updates works the same way: it checks when opened and lists each available version with its notes.\n"
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.0/telescope-linux-0.4.0-x86_64.tar.gz",
+  "size": 20431714,
+  "sha256": "ea025255f83f2ebaa0703edc641a2e00d2df827635ff348e61ac826bfaaaeb08",
+  "notes": "- **Roles.** Server Settings → Roles: create roles, give them a colour, drag them into order, and choose their permissions, library access, request limits and members.\n- **Role pills** on profile pages.\n- **Users.** Give accounts several roles, approve sign-ups into roles, and transfer server ownership.\n- Server Settings shows each staff member only what their permissions allow.\n- Technical details on a title show for everyone.\n- Needs a server on 0.4.0.\n"
 }
