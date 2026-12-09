@@ -2,8 +2,9 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "released": "2026-12-09",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.3.4",
-  "digest": "sha256:840346e3a8a3f137a0aaa9d99caf25cc590659e3ae1ad34d4e49b06bd53140ae"
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.3.5",
+  "digest": "sha256:5dd1a90efab66d85d6e7872d96c027d0f5e681eb656225b88907e87cdf896821",
+  "notes": "- **Check for updates.** Server Settings → General always shows the server's version and a **Check for updates** button. When a new version is out, it stands out with its release notes and **Update**.\n- **Release notes.** Each update shows what's new before you install it.\n- A new release shows up sooner after the server restarts.\n"
 }
