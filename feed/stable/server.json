@@ -2,8 +2,8 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "released": "2026-12-09",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.3.3",
-  "digest": "sha256:3598fda273ff72b8945685e78fa3b59c54b0a40c9a3f402a03e4ad7cd7d1583f"
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.3.4",
+  "digest": "sha256:840346e3a8a3f137a0aaa9d99caf25cc590659e3ae1ad34d4e49b06bd53140ae"
 }
