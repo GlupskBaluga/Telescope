@@ -2,10 +2,10 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.0/telescope-linux-0.4.0-x86_64.tar.gz",
-  "size": 20431714,
-  "sha256": "ea025255f83f2ebaa0703edc641a2e00d2df827635ff348e61ac826bfaaaeb08",
-  "notes": "- **Roles.** Server Settings → Roles: create roles, give them a colour, drag them into order, and choose their permissions, library access, request limits and members.\n- **Role pills** on profile pages.\n- **Users.** Give accounts several roles, approve sign-ups into roles, and transfer server ownership.\n- Server Settings shows each staff member only what their permissions allow.\n- Technical details on a title show for everyone.\n- Needs a server on 0.4.0.\n"
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.1/telescope-linux-0.4.1-x86_64.tar.gz",
+  "size": 20433685,
+  "sha256": "e5e910f99c92913cf194ab708c8d9cfd5503d1f2b6a06d6910cd215212f7b554",
+  "notes": "- **Fixed:** \"Find another subtitle\" in the player shows only for people who may edit metadata.\n"
 }
