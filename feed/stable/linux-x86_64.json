@@ -2,10 +2,10 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.3.5",
+  "version": "0.3.6",
   "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.5/telescope-linux-0.3.5-x86_64.tar.gz",
-  "size": 20334127,
-  "sha256": "63f97ab8ccc2989b1e22dddad97cdf94a60c293584948e1329463962de31776d",
-  "notes": "- **Release notes.** The update card shows what's new in the version on offer, and after an update, **What's new** shows once.\n- **Server updates.** Server Settings → General has an Updates section with **Check for updates**, and shows a server update's release notes before you install it.\n"
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.6/telescope-linux-0.3.6-x86_64.tar.gz",
+  "size": 20302064,
+  "sha256": "d2959ee1af36716ad0928d81c6452347dece8b821f2cf6482844973050bc997a",
+  "notes": "- **Automatic updates.** Telescope downloads new versions in the background and switches to them the next time it starts, then shows what's new. Turn it off in Account → Preferences.\n- **Update menu.** Opening it checks for updates right away. Pick a version to see its release notes before you update.\n- **Server updates.** Server Settings → General → Updates works the same way: it checks when opened and lists each available version with its notes.\n"
 }
