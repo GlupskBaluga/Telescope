@@ -2,9 +2,9 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.3/telescope-linux-0.3.3-x86_64.tar.gz",
-  "size": 20392164,
-  "sha256": "509cec752d628f87013d25fa6650d681611b1fd5c18f9eab4c1cdede04785695"
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.4/telescope-linux-0.3.4-x86_64.tar.gz",
+  "size": 20300775,
+  "sha256": "08cdb5a725766188726f65c35447e49b849d5512bbcd2bdb6e8a058677366675"
 }
