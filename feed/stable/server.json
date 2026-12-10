@@ -2,9 +2,9 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.4.1",
-  "released": "2026-12-09",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.1",
-  "digest": "sha256:3f53e6e486d64bbd9fd7fd682c7c1f20d3dfd68f08abd1b7db9f3cb334fdbc0a",
-  "notes": "- **Fixed:** the server owner could be refused Watch Together, downloads, requests or public links when @everyone didn't have them.\n- **Fixed:** \"Find another subtitle\" is offered only to people who may edit metadata.\n"
+  "version": "0.4.2",
+  "released": "2026-12-10",
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.2",
+  "digest": "sha256:be39973fc446c6512814003db66d2e08ca3a27a7c001ca5cb1c8c4ff5ca7363b",
+  "notes": "- **Intel and AMD hardware transcoding.** The server image now includes the video drivers, so Quick Sync works (for example on Intel N100 mini PCs).\n- **Faster** Home, search, Collections, library grids and playback start, especially on small CPUs and network shares.\n- Large libraries no longer run out of open files under load.\n- Permission changes reach signed-in people within a minute.\n- Requests are hidden when Radarr or Sonarr isn't set up.\n- Intro detection is off until the server owner turns it on.\n- The server image is about 1 GB smaller. Letterboxd now links by username only.\n- **Security fixes for roles:** staff can no longer give themselves permissions or library access they don't have.\n- Behind a reverse proxy, a request without X-Forwarded-For now counts as outside the local network.\n- Kids profiles can't approve Quick Login, and a profile with a PIN can no longer be made a kids profile.\n- Background jobs skip a library whose share is offline.\n- Titles without a TMDB match keep their watch state when their file comes back, and no longer show \"Released 1 January\".\n"
 }
