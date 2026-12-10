@@ -2,10 +2,10 @@
   "schema": 1,
   "target": "linux-x86_64",
   "channel": "stable",
-  "version": "0.4.1",
-  "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.1/telescope-linux-0.4.1-x86_64.tar.gz",
-  "size": 20433685,
-  "sha256": "e5e910f99c92913cf194ab708c8d9cfd5503d1f2b6a06d6910cd215212f7b554",
-  "notes": "- **Fixed:** \"Find another subtitle\" in the player shows only for people who may edit metadata.\n"
+  "version": "0.4.2",
+  "released": "2026-12-10",
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.2/telescope-linux-0.4.2-x86_64.tar.gz",
+  "size": 20471783,
+  "sha256": "886661f71f7671b4c02b8785074013938affea7964a53721677ffb8d339cba0e",
+  "notes": "- Permission changes from the server owner show up within a minute, without signing in again.\n- Requests and Radarr/Sonarr options are hidden when the server doesn't have them; so is Online search without TMDB.\n- Kids profiles get fitting empty pages, and no longer offer Quick Login.\n- Fixed a crash when closing the window during playback.\n- Fixed downloads of a title already downloaded on another device, and the size recorded for finished downloads.\n- Large libraries open faster.\n- Long titles and Server Settings pages fit small windows.\n- Server Settings → Users shows new join requests right away.\n- \"Converting\" shows \"under a minute\" instead of \"0m left\".\n"
 }
