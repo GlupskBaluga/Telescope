@@ -2,10 +2,10 @@
   "schema": 1,
   "target": "windows-x86_64",
   "channel": "stable",
-  "version": "0.3.6",
-  "released": "2026-12-09",
-  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.3.6/Telescope-Setup-0.3.6.exe",
-  "size": 38685768,
-  "sha256": "39507750ce99047b11525710c3268423eb3e1a841ed7d40a223742fa1e7951c9",
-  "notes": "First public release of Telescope for Windows.\n\n- **Install** with `Telescope-Setup-0.3.6.exe`, or unpack the zip and run it as is.\n- **Server Settings** has the new Updates menu: it checks when opened and lists each available server version with its release notes.\n- Updates for the Windows app itself are manual for now: download the new version from this page.\n"
+  "version": "0.4.2",
+  "released": "2026-12-11",
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.2/Telescope-Setup-0.4.2.exe",
+  "size": 38823817,
+  "sha256": "196c7aa0d14ae8249d141ee0084994b64d9dbf4e2c31fc309b1b39b2ec6e969e",
+  "notes": "- **Updates in the app.** Telescope checks for updates and installs them itself: from the bell or the foot of the account pages, pick a version and read its notes before updating. **Automatic updates** (Account → Preferences, on by default) download a new version in the background and install it when you close Telescope; **Restart now** installs it at once. After an update, **What's new** shows its notes once.\n- **Roles.** Server Settings → Users: create roles, give them a colour, drag them into order, and choose their permissions, library access, request limits and members. Accounts can have several roles, sign-ups are approved into roles, and the owner can transfer server ownership.\n- **Role pills** on profile pages.\n- Server Settings shows each staff member only what their permissions allow, and permission changes show up within a minute, without signing in again.\n- Requests and Radarr/Sonarr options are hidden when the server doesn't have them; so is Online search without TMDB.\n- Kids profiles get fitting empty pages.\n- \"Find another subtitle\" in the player shows only for people who may edit metadata.\n- Movies and Shows: Retry after an outage loads the genres again.\n- Needs a server on 0.4.0 or later.\n"
 }
