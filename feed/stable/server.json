@@ -2,9 +2,9 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.4.2",
-  "released": "2026-12-10",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.2",
-  "digest": "sha256:be39973fc446c6512814003db66d2e08ca3a27a7c001ca5cb1c8c4ff5ca7363b",
-  "notes": "- **Intel and AMD hardware transcoding.** The server image now includes the video drivers, so Quick Sync works (for example on Intel N100 mini PCs).\n- **Faster** Home, search, Collections, library grids and playback start, especially on small CPUs and network shares.\n- Large libraries no longer run out of open files under load.\n- Permission changes reach signed-in people within a minute.\n- Requests are hidden when Radarr or Sonarr isn't set up.\n- Intro detection is off until the server owner turns it on.\n- The server image is about 1 GB smaller. Letterboxd now links by username only.\n- **Security fixes for roles:** staff can no longer give themselves permissions or library access they don't have.\n- Behind a reverse proxy, a request without X-Forwarded-For now counts as outside the local network.\n- Kids profiles can't approve Quick Login, and a profile with a PIN can no longer be made a kids profile.\n- Background jobs skip a library whose share is offline.\n- Titles without a TMDB match keep their watch state when their file comes back, and no longer show \"Released 1 January\".\n"
+  "version": "0.4.3",
+  "released": "2026-12-17",
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.3",
+  "digest": "sha256:13139f206184780c1fc4bfdfee95e1d8d1f82490cd4b1be0b7ff8dd8d5f9953b",
+  "notes": "- **Redo trickplay:** a title's ⋯ menu can make its seek-preview pictures again (a movie, an episode, or a whole season or show).\n- **Watch together from the player:** a button in the web player starts a Watch Together on what is playing.\n- The server gives memory back after busy periods instead of growing all week.\n- A title's version reads \"Auto\" until you pick one, and Play plays the one you picked.\n- Rating sites that can't be used aren't offered in Preferences.\n- On phones: the title page's Back and Close buttons no longer cover the season and episode lists, and the player's controls fit the screen.\n- The web client no longer shows Check for updates; it updates with the server.\n"
 }
