@@ -2,9 +2,9 @@
   "schema": 1,
   "target": "server",
   "channel": "stable",
-  "version": "0.4.3",
-  "released": "2026-12-17",
-  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.3",
-  "digest": "sha256:13139f206184780c1fc4bfdfee95e1d8d1f82490cd4b1be0b7ff8dd8d5f9953b",
-  "notes": "- **Redo trickplay:** a title's ⋯ menu can make its seek-preview pictures again (a movie, an episode, or a whole season or show).\n- **Watch together from the player:** a button in the web player starts a Watch Together on what is playing.\n- The server gives memory back after busy periods instead of growing all week.\n- A title's version reads \"Auto\" until you pick one, and Play plays the one you picked.\n- Rating sites that can't be used aren't offered in Preferences.\n- On phones: the title page's Back and Close buttons no longer cover the season and episode lists, and the player's controls fit the screen.\n- The web client no longer shows Check for updates; it updates with the server.\n"
+  "version": "0.4.4",
+  "released": "2026-12-18",
+  "image": "ghcr.io/glupskbaluga/telescope-server:0.4.4",
+  "digest": "sha256:ebb4bb3e43f5f5ed51228cb92c15d15fb874d4a8ff2f3c7f2de081e6752f3ce6",
+  "notes": "- Generated posters show titles in Cyrillic, Greek, Chinese, Japanese, Korean and other scripts instead of empty boxes.\n- **Watch together:** a session started from the player ends when the player closes or plays something else.\n- On phones: sign-in and search bring up the right keyboard, long rows load their pictures as you scroll, and full-height screens fit above the browser's address bar.\n- In Server Settings → Users, an account's library choices go below the library name in narrow windows instead of cutting the name off.\n"
 }
