@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "target": "android",
+  "channel": "stable",
+  "version": "0.4.4",
+  "released": "2026-12-18",
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.4/telescope-android-phone-0.4.4-40499.apk",
+  "size": 25240525,
+  "sha256": "06cea809c316424d8cceffc616856d9c53cecb31489c925fb7c5fe8c925f010a",
+  "notes": "- **Roles.** Server Settings → Users: create roles, order them, and choose their permissions, library access, request limits and members. Accounts can have several roles, sign-ups are approved into roles, and the owner can transfer server ownership.\n- **Role pills** on profile pages. Server Settings shows each staff member only what their permissions allow, and permission changes show up without signing in again.\n- **Server updates** in Server Settings → General: the versions on offer with their notes, and Update where the server's updater runs.\n- **What's new** shows a version's notes once after an update.\n- **Watch together from the player:** start a session from what's playing, at the same spot. A session keeps going for 20 seconds while the app is out of sight, and members' Play and Pause work again.\n- **Downloads:** choose which seasons and episodes to download. Downloading many titles skips the ones already here and says what was queued, skipped or failed. Downloaded copies list their audio tracks, and offline mode shows every profile with copies on the device.\n- **New profile setup.**\n- Sign-in, Create account and Forgot password work as in the other apps; a new account waits for approval on the page.\n- Requests, Calendar, Radarr/Sonarr and Online search are hidden when the server doesn't have them.\n- Tablets: better layouts in landscape, split screen and with large text.\n- Fixed a crash when reopening the app after leaving it with Back.\n- Fixes to search, the keyboard, the player, title pages and collections.\n- Needs a server on 0.4.0 or later.\n"
+}
