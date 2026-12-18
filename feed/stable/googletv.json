@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "target": "googletv",
+  "channel": "stable",
+  "version": "0.4.4",
+  "released": "2026-12-18",
+  "url": "https://github.com/GlupskBaluga/Telescope/releases/download/v0.4.4/telescope-googletv-0.4.4-40499.apk",
+  "size": 20057074,
+  "sha256": "8bd251eb0aa3c69f46a2db9c993cde8fc8415d57ffac38a7f914d86fa4341efa",
+  "notes": "- **Calendar:** the week's upcoming movies and episodes, with Today, Previous and Next, when the server has Radarr or Sonarr.\n- **Watch together from the player:** start a session from what's playing, at the same spot.\n- **Customize Home** at the end of Home.\n- **What's new** shows a version's notes once after an update.\n- **Collections:** a menu on a long press, Add titles and Rearrange on a collection's page, and one field to search or create when adding to a collection.\n- **New profile setup.**\n- **Role pills** on profile pages. Staff tools follow each profile's permissions, and permission changes show up without signing in again.\n- Sign-in, Create account and Forgot password work as in the other apps; a new account waits for approval on the page.\n- Requests, Radarr/Sonarr and Online search are hidden when the server doesn't have them.\n- Smoother scrolling and faster page opens.\n- Focus stays where you expect: in a poster's column when moving up and down, in dialogs, and on the control you came from after Back.\n- TalkBack names tiles, cast, episodes, ratings, people and profiles.\n- Fixed a crash when pressing Back many times quickly.\n- Needs a server on 0.4.0 or later.\n"
+}
